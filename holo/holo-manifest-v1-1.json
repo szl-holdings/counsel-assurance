@@ -1,0 +1,26 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  ".hf-space.json",
+  "Dockerfile",
+  "README.md",
+  "a11oy_kernel.py",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "cases.json",
+  "policy_bundle.json",
+  "requirements.txt",
+  "szl_space_brain.py",
+  "vertical_manifest.json"
+ ],
+ "generated_utc": "2026-11-26T23:30:46Z",
+ "head": "114f3abe99e2b3e7a9eb384239d415d2411ad7d2",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/counsel-assurance",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
