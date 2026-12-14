@@ -2,10 +2,22 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/counsel-assurance](https://huggingface.co/spaces/SZLHOLDINGS/counsel-assurance), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The image evaluates frozen demonstration cases. The excerpt does not state whether the repository is non-clinical or whether its data are synthetic-only; those properties are UNKNOWN. Patient data and PHI handling are also UNKNOWN.
+
 ## Run it
 
 - ```bash
 docker build -t counsel-assurance . && docker run -p 7860:7860 counsel-assurance
+## What this is NOT
+
+- It is not legal advice.
+- It does not perform automatic filing or client communication.
+- It does not own product logic.
+- It has no formula authority.
+- Its status is `ROADMAP` until Hub runtime readback.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/counsel-assurance
 
